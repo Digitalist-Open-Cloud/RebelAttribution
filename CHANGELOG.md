@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Requires Matomo 6.
+
 ### Added
 
 - "Attribution" in the reporting menu, with two pages for the goal you pick:
