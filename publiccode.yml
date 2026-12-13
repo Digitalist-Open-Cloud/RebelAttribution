@@ -1,0 +1,45 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Attribution"
+url: "https://github.com/Digitalist-Open-Cloud/RebelAttribution"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - marketing
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Shows which channels earn the conversions of a goal in Matomo, by looking at every visit a visitor made before converting."
+    longDescription: |
+      Matomo gives a conversion to the last visit before it. Rebel Attribution looks at every
+      visit the visitor made in the days before converting, so a channel that brings visitors
+      who convert later gets its share. You can compare attribution models, see the role each
+      channel plays and the journeys visitors take before they convert.
+    features:
+      - "Compare attribution models for a goal or for orders"
+      - "The role of each channel: first, in between or last"
+      - "The journeys visitors take before they convert"
+      - "Conversions and revenue per channel"
+      - "Uses the data Matomo already has"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
